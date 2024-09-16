@@ -1,0 +1,4 @@
+{{- range .Page.Pages }}
+<h3>{{ .Title | safeHTML }}</h3>
+<div>{{ .RenderShortcodes | safeHTML }}</div>
+{{- end }}
