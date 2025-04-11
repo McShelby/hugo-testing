@@ -1,5 +1,5 @@
 +++
-title = '{{ replace .File.ContentBaseName "-" " " | title }}'
+title = '{{ replace .File.ContentBaseName "-" " " | strings.FirstUpper }}'
 date = {{ .Date }}
-draft = true
+draft = false
 +++
