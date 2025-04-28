@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <ul>
+  {{ range .Pages }}
+    <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ partialCached "inline/page-walker" . .Path | safeHTML }}</li>
+  {{ end }}
+  </ul>
+{{ end }}
+
+{{- define "partials/inline/page-walker" }}
+<ul>
+{{ range .Pages }}
+<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ partialCached "inline/page-walker" . .Path | safeHTML }}</li>
+{{- end }}
+</ul>
+{{- end }}
