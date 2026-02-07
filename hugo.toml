@@ -4,6 +4,20 @@ theme = 'mytheme'
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = true
 
+[outputFormats]
+  [outputFormats.print]
+    name= 'print'
+    baseName = 'index.print'
+    isHTML = true
+    mediaType = 'text/html'
+    permalinkable = false
+    noUgly = true
+
+[outputs]
+  home = ['html', 'rss', 'print']
+  section = ['html', 'rss', 'print']
+  page = ['html', 'print']
+
 [languages]
   [languages.en]
     title = 'English'
@@ -14,4 +28,3 @@ defaultContentLanguageInSubdir = true
     title = 'German'
     weight = 2
     languageCode = 'de'
-
