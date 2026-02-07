@@ -1,3 +1,17 @@
 baseURL = 'https://example.org/'
-languageCode = 'en-us'
-title = 'My New Hugo Site'
+theme = 'mytheme'
+
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = true
+
+[languages]
+  [languages.en]
+    title = 'English'
+    weight = 1
+    languageCode = 'en'
+
+  [languages.de]
+    title = 'German'
+    weight = 2
+    languageCode = 'de'
+
